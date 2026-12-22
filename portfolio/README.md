@@ -1,12 +1,12 @@
 # Personal portfolio
 
-A lightweight, responsive portfolio built with separate HTML, CSS, and JavaScript files. The content is intentionally filled with clear placeholders so you can add your own details without invented projects or experience.
+A lightweight, responsive portfolio built with separate HTML, CSS, and JavaScript files. The bio reflects Tanishq's stated background in C++, Python, JavaScript, and machine learning, plus current web-development learning. Unknown personal details remain clear placeholders rather than invented claims.
 
 ## Personalize the site
 
 - Edit the text and project/experience placeholders in `public/index.html`.
-- Replace the sample email address in `public/index.html` and `public/script.js`.
-- Replace the sample social profile URLs in `public/index.html`.
+- Add your email address in the contact section and update `portfolioEmail` in `public/script.js`.
+- Replace the social profile placeholders in `public/index.html` with your own profile links.
 - Adjust the color tokens and responsive styles in `public/styles.css`.
 - Replace the abstract project artwork with your own images when you have them.
 
