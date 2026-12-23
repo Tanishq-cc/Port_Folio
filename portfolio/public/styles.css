@@ -49,6 +49,7 @@ html[data-theme="light"] {
 }
 
 html {
+  background: var(--page);
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
 }
@@ -63,6 +64,11 @@ body {
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   transition: background-color 240ms ease, color 240ms ease;
+}
+
+main,
+main > section {
+  background: var(--page);
 }
 
 body,
@@ -125,8 +131,7 @@ svg {
   z-index: 10;
   top: 0;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--page) 88%, transparent);
-  backdrop-filter: blur(18px);
+  background: var(--page);
 }
 
 .nav-shell {
@@ -606,11 +611,6 @@ p {
   text-transform: uppercase;
 }
 
-.capabilities-section,
-.skills-section {
-  background: var(--page-raised);
-}
-
 .capabilities-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -958,10 +958,6 @@ p {
   font-style: italic;
 }
 
-.journey-section {
-  background: var(--page-raised);
-}
-
 .timeline {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1006,7 +1002,7 @@ p {
   height: 7px;
   border: 1px solid var(--gold);
   border-radius: 50%;
-  background: var(--page-raised);
+  background: var(--page);
 }
 
 .timeline-date {
@@ -1039,7 +1035,6 @@ p {
 
 .contact-section {
   padding: 122px 0;
-  background: var(--page);
 }
 
 .contact-wrap {
@@ -1152,7 +1147,7 @@ p {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  background: var(--page-raised);
+  background: var(--page);
 }
 
 .footer-inner {
