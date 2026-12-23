@@ -179,7 +179,6 @@ svg {
 }
 
 .nav-links > a:hover,
-.social-links a:hover,
 .text-link:hover,
 .back-to-top:hover {
   color: var(--gold-bright);
@@ -823,10 +822,6 @@ p {
   transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.project-art-image-portrait {
-  object-position: center 38%;
-}
-
 .project-art-image-truthlens {
   object-fit: contain;
 }
@@ -997,39 +992,6 @@ p {
   margin-bottom: 21px;
   color: var(--text-soft);
   font-size: 13px;
-}
-
-.contact-email {
-  display: inline-flex;
-  padding-bottom: 5px;
-  border-bottom: 1px solid var(--gold);
-  align-items: center;
-  gap: 13px;
-  color: var(--gold-bright);
-  font-family: var(--serif);
-  font-size: 19px;
-}
-
-.contact-email span {
-  font-family: var(--sans);
-  font-size: 12px;
-}
-
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  margin-top: 35px;
-  gap: 18px;
-}
-
-.social-links a {
-  color: var(--text-soft);
-  font-size: 10px;
-  transition: color 180ms ease;
-}
-
-.social-links a span {
-  color: var(--gold-bright);
 }
 
 .contact-form {
